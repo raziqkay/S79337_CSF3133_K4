@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Grade Calculator</title>
+    <!-- Extension 9: link the stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Student Grade Calculator</h2>
+    <!-- Fix 1: "return" lets checkMark() cancel the form submission -->
+    <form name="gradeForm" onsubmit="return checkMark()">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name"><br>
+    <label for="mark">Mark (0-100):</label><br>
+    <input type="text" id="mark" name="mark"><br>
+    <button type="submit">Check Grade</button>
+    <!-- Extension 7: Random Mark button (type="button" so it does not submit) -->
+    <button type="button" onclick="randomMark()">Random Mark</button>
+    </form>
+    <p id="result"></p>
+    <!-- Extension 8: date and time of checking -->
+    <p id="checkedOn"></p>
+    <!-- Fix 2: function name is showTable (case-sensitive) -->
+    <button onclick="showTable()">Show Grade Table</button>
+    <div id="tableContainer"></div>
+    <!-- Fix 3: correct file name grade.js -->
+    <script src="grade.js"></script>
+</body>
+</html>
