@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KampusFit Club Membership</title>
+<link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+<!-- Side navigation (fixed on the left) -->
+<nav class="sidenav">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#coach">Coach</a>
+  <a href="#join">Join</a>
+</nav>
+
+<!-- Main content (margin keeps it clear of the nav) -->
+<main>
+
+  <!-- 1. Banner with transparent text overlay -->
+  <header class="banner" id="home">
+    <img src="banner.jpeg" alt="Students exercising together">
+    <div class="overlay">
+      <h1>KampusFit Club</h1>
+      <p>Stronger together, on and off campus.</p>
+    </div>
+  </header>
+
+  <!-- About section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>KampusFit is a student club that organises weekly workouts, runs and
+    healthy-living talks for all UMT students, from beginners to athletes.</p>
+  </section>
+
+  <!-- 3. Coach profile card -->
+  <section id="coach">
+    <h2>Meet the Coach</h2>
+    <div class="card">
+      <img src="coach.jpeg" alt="Coach Aiman">
+      <h3>Lewis Verstappen</h3>
+      <p class="title">Head Coach</p>
+      <p>Certified fitness trainer with 8 years of experience helping students reach their goals.</p>
+      <div class="social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+      </div>
+    <a class="contact-btn" id="contact" href="mailto:coach@kampusfit.example">Contact</a>
+    </div>
+  </section>
+
+  <!-- 4. Join section: form placed on an image -->
+  <section id="join" class="join">
+    <h2>Join Us</h2>
+
+    <!-- 5. Progress bar above the form -->
+    <div class="progress-container">
+      <div class="progress-bar" id="bar"></div>
+    </div>
+    <p id="percent">0%</p>
+    <p id="status" class="ready"></p>
+
+    <form id="signup">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="activity">Preferred Activity</label>
+      <select id="activity" name="activity" required>
+        <option value="">-- Select --</option>
+        <option value="running">Running</option>
+        <option value="rugby"> Rugby </option>
+        <option value="yoga">Yoga</option>
+        <option value="futsal">Futsal</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+</main>
+
+<script src="lab7_ExerB.js"></script>
+</body>
+</html>
