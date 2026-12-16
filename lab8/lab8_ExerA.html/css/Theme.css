@@ -1,0 +1,54 @@
+/* Theme variables override Bootstrap */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Inter", sans-serif;
+}
+/* Headings use the Google Font */
+h1, h2, .h5, .navbar-brand { font-family: "Playfair Display", serif; }
+section, .hero { scroll-margin-top: 60px; }
+
+/* Navbar */
+.navbar { background-color: var(--brand); }
+.navbar .nav-link.active { color: var(--brand-accent); border-bottom: 2px solid var(--brand-accent); }
+
+/* Branded button */
+.btn-accent {
+  --bs-btn-bg: var(--brand-accent);
+  --bs-btn-border-color: var(--brand-accent);
+  --bs-btn-color: #0B3C49;
+  --bs-btn-hover-bg: #dca033;
+  --bs-btn-hover-border-color: #dca033;
+  --bs-btn-hover-color: #0B3C49;
+  --bs-btn-active-bg: #dca033;
+  font-weight: 600;
+}
+
+/* Hero slides (text is centred) */
+.hero { min-height: 420px; padding: 110px 12% 70px; text-align: center; color: #fff; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); background-size: cover; }
+.hero .btn { text-shadow: none; }
+.hero-1 { background-image: linear-gradient(135deg, #0E7490, #0B3C49); }
+.hero-2 { background-image: linear-gradient(135deg, #0B3C49, #b07d22); }
+.hero-3 { background-image: linear-gradient(135deg, #2b8a9e, #134e5e); }
+
+/* Section headings and backgrounds */
+.heading { color: var(--brand-dark); margin-bottom: 2rem; }
+.heading::after { content: ""; display: block; width: 50px; height: 3px; margin-top: 8px; background: var(--brand-accent); }
+.center { text-align: center; }
+.center::after { margin-left: auto; margin-right: auto; }
+.sand { background-color: var(--brand-sand); }
+
+/* Card picture areas */
+.pic { height: 160px; background-size: cover; border-radius: 6px 6px 0 0; }
+.pic-1 { background-image: linear-gradient(135deg, #8ecbd6, #0E7490); }
+.pic-2 { background-image: linear-gradient(135deg, #F2B544, #0E7490); }
+.pic-3 { background-image: linear-gradient(135deg, #BDE3EA, #0B3C49); }
+
+/* Footer */
+footer { background-color: var(--brand-dark); color: #fff; }
+footer a { color: #fff; }
