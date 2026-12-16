@@ -1,0 +1,45 @@
+/* Theme colours and fonts */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+/* Headings use a second Google Font */
+h1, h2, h3, .navbar-brand { font-family: "Montserrat", sans-serif; }
+p { line-height: 1.6; }
+section, .hero { scroll-margin-top: 60px; }
+
+/* Navbar and active link */
+.navbar { background-color: var(--bs-primary); }
+.navbar-brand { font-size: 1.4rem; text-align: center; }
+.navbar .nav-link.active { color: #FBBF24; border-bottom: 2px solid #FBBF24; }
+
+/* Buttons: compiled Bootstrap needs its button variables set too */
+.btn-primary {
+  --bs-btn-bg: #FBBF24;
+  --bs-btn-border-color: #FBBF24;
+  --bs-btn-color: #1E1B4B;
+  --bs-btn-hover-bg: #F59E0B;
+  --bs-btn-hover-border-color: #F59E0B;
+  --bs-btn-hover-color: #1E1B4B;
+  --bs-btn-active-bg: #F59E0B;
+}
+
+/* Header background */
+.hero { padding: 110px 0 60px; color: #fff; background-image: linear-gradient(135deg, #1E1B4B, #6D28D9); background-size: cover; }
+
+/* Section heading */
+.heading { display: inline-block; margin-bottom: 1.5rem; border-bottom: 3px solid #FBBF24; }
+
+/* Product cards */
+.card { margin-bottom: 20px; border-radius: 10px; overflow: hidden; transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15); }
+.pic { height: 150px; background-size: cover; }
+.pic-1 { background-image: linear-gradient(135deg, #C4B5FD, #6D28D9); }
+.pic-2 { background-image: linear-gradient(135deg, #FBBF24, #6D28D9); }
+.pic-3 { background-image: linear-gradient(135deg, #A5B4FC, #1E1B4B); }
+.price { color: var(--bs-primary); font-weight: bold; }
+
+/* Contact area and footer */
+.contact { background-color: #F5F3FF; }
+footer { background-color: #212529; color: #fff; text-align: center; padding: 20px; }
